@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOIRÉ | Modern Streetwear</title>
+
+    <meta name="description" content="Discover modern streetwear at NOIRÉ. Explore everyday essentials, oversized fits and timeless fashion.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE ₹1999
+    </div>
+
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <a href="#home" class="logo">NOIRÉ</a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">HOME</a>
+            <a href="#collections">COLLECTIONS</a>
+            <a href="#shop">SHOP</a>
+            <a href="#story">OUR STORY</a>
+        </nav>
+
+        <a href="#cart" class="cart-link">
+            BAG (<span id="cartCount">0</span>)
+        </a>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="hero-subtitle">THE NEW STREETWEAR ESSENTIALS</p>
+
+            <h1>STYLE THAT<br>SPEAKS.</h1>
+
+            <p>Redefine everyday fashion with confidence.</p>
+
+            <a href="#shop" class="hero-button">
+                EXPLORE COLLECTION
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="intro">
+
+        <p>NOT JUST CLOTHING. IT'S AN ATTITUDE.</p>
+
+        <h2>
+            Designed for those who
+            <span>create their own rules.</span>
+        </h2>
+
+        <p>
+            Discover versatile streetwear designed to make
+            everyday style effortless.
+        </p>
+
+    </section>
+
+
+    <!-- COLLECTIONS -->
+    <section class="collections" id="collections">
+
+        <div class="section-heading">
+            <p>EXPLORE NOIRÉ</p>
+            <h2>OUR COLLECTIONS</h2>
+        </div>
+
+        <div class="collection-grid">
+
+            <div class="collection-card">
+
+                <img
+                    class="collection-image"
+                    src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=900"
+                    alt="Streetwear T-shirt collection"
+                >
+
+                <h3>OVERSIZED TEES</h3>
+                <a href="#shop">EXPLORE →</a>
+
+            </div>
+
+
+            <div class="collection-card">
+
+                <img
+                    class="collection-image"
+                    src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=900"
+                    alt="Hoodie collection"
+                >
+
+                <h3>HOODIES</h3>
+                <a href="#shop">EXPLORE →</a>
+
+            </div>
+
+
+            <div class="collection-card">
+
+                <img
+                    class="collection-image"
+                    src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900"
+                    alt="Everyday streetwear fashion"
+                >
+
+                <h3>EVERYDAY ESSENTIALS</h3>
+                <a href="#shop">EXPLORE →</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOP SECTION -->
+    <section class="shop" id="shop">
+
+        <div class="section-heading">
+            <p>CURATED FOR YOU</p>
+            <h2>BESTSELLERS</h2>
+        </div>
+
+        <div class="product-grid">
+
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card">
+
+                <img
+                    class="product-image"
+                    src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=900"
+                    alt="Classic oversized T-shirt"
+                >
+
+                <p class="product-category">ESSENTIALS</p>
+
+                <h3>Classic Oversized Tee</h3>
+
+                <p class="product-price">₹899</p>
+
+                <label for="size1">Select Size</label>
+
+                <select class="size-select" id="size1">
+                    <option value="">Choose size</option>
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                    <option value="XL">XL</option>
+                </select>
+
+                <button
+                    class="add-button"
+                    data-name="Classic Oversized Tee"
+                    data-price="899">
+                    ADD TO BAG
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card">
+
+                <img
+                    class="product-image"
+                    src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=900"
+                    alt="Urban graphic T-shirt"
+                >
+
+                <p class="product-category">NEW ARRIVAL</p>
+
+                <h3>Urban Graphic Tee</h3>
+
+                <p class="product-price">₹999</p>
+
+                <label for="size2">Select Size</label>
+
+                <select class="size-select" id="size2">
+                    <option value="">Choose size</option>
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                    <option value="XL">XL</option>
+                </select>
+
+                <button
+                    class="add-button"
+                    data-name="Urban Graphic Tee"
+                    data-price="999">
+                    ADD TO BAG
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card">
+
+                <img
+                    class="product-image"
+                    src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=900"
+                    alt="Minimal streetwear hoodie"
+                >
+
+                <p class="product-category">BESTSELLER</p>
+
+                <h3>Minimal Street Hoodie</h3>
+
+                <p class="product-price">₹1799</p>
+
+                <label for="size3">Select Size</label>
+
+                <select class="size-select" id="size3">
+                    <option value="">Choose size</option>
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                    <option value="XL">XL</option>
+                </select>
+
+                <button
+                    class="add-button"
+                    data-name="Minimal Street Hoodie"
+                    data-price="1799">
+                    ADD TO BAG
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+            <div class="product-card">
+
+                <img
+                    class="product-image"
+                    src="https://images.unsplash.com/photo-1578681994506-b8f463449011?w=900"
+                    alt="Relaxed fit sweatshirt"
+                >
+
+                <p class="product-category">LIMITED EDITION</p>
+
+                <h3>Relaxed Fit Sweatshirt</h3>
+
+                <p class="product-price">₹1499</p>
+
+                <label for="size4">Select Size</label>
+
+                <select class="size-select" id="size4">
+                    <option value="">Choose size</option>
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                    <option value="XL">XL</option>
+                </select>
+
+                <button
+                    class="add-button"
+                    data-name="Relaxed Fit Sweatshirt"
+                    data-price="1499">
+                    ADD TO BAG
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BRAND STORY -->
+    <section class="story" id="story">
+
+        <div class="story-content">
+
+            <p>THE NOIRÉ PHILOSOPHY</p>
+
+            <h2>LESS BUT<br>BETTER.</h2>
+
+            <p>
+                We believe great style doesn't need to be complicated.
+                NOIRÉ brings together comfort, simplicity and
+                contemporary streetwear.
+            </p>
+
+            <a href="#shop">DISCOVER OUR STYLE →</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOPPING CART -->
+    <section class="cart-section" id="cart">
+
+        <div class="section-heading">
+            <p>YOUR SELECTION</p>
+            <h2>SHOPPING BAG</h2>
+        </div>
+
+        <p id="cartItemsCount">0 ITEMS</p>
+
+        <div id="cartItems">
+            <p class="empty-cart">
+                Your bag is currently empty.
+            </p>
+        </div>
+
+        <div class="cart-total">
+
+            <h3>SUBTOTAL</h3>
+
+            <strong id="cartSubtotal">₹0</strong>
+
+        </div>
+
+        <button id="checkoutButton" class="checkout-button">
+            PROCEED TO CHECKOUT
+        </button>
+
+        <p class="cart-note">
+            Checkout integration coming soon.
+        </p>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+
+        <p>STAY IN THE LOOP</p>
+
+        <h2>BE PART OF THE NOIRÉ WORLD.</h2>
+
+        <p>Get updates on new drops and collections.</p>
+
+        <form id="newsletterForm">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email address"
+                required
+            >
+
+            <button type="submit">SUBSCRIBE</button>
+
+        </form>
+
+        <p id="newsletterMessage"></p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-logo">NOIRÉ</div>
+
+        <p>MODERN STREETWEAR. TIMELESS ATTITUDE.</p>
+
+        <div class="footer-links">
+            <a href="#home">HOME</a>
+            <a href="#shop">SHOP</a>
+            <a href="#story">ABOUT</a>
+        </div>
+
+        <p class="copyright">
+            © <span id="year"></span> NOIRÉ. ALL RIGHTS RESERVED.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,604 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f7f5f0;
+    color: #191919;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* ANNOUNCEMENT BAR */
+.announcement-bar {
+    background: #191919;
+    color: white;
+    text-align: center;
+    padding: 9px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* NAVIGATION */
+.navbar {
+    height: 85px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f7f5f0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #e6e2d9;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a,
+.cart-link {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+.nav-links a:hover,
+.cart-link:hover {
+    color: #9a795b;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    font-size: 25px;
+}
+
+/* HERO */
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 80px 9%;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,0.72), rgba(0,0,0,0.08)),
+        url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1800')
+        center 35% / cover no-repeat;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-subtitle {
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 1.05;
+    margin-bottom: 22px;
+}
+
+.hero-content > p:not(.hero-subtitle) {
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #f7f5f0;
+    color: #191919;
+    padding: 15px 28px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #b59a7b;
+    color: white;
+}
+
+/* INTRO */
+.intro {
+    text-align: center;
+    padding: 105px 20px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.intro > p:first-child,
+.section-heading > p,
+.story-content > p:first-child,
+.newsletter > p:first-child {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #967c60;
+    font-weight: 700;
+}
+
+.intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.intro h2 span {
+    display: block;
+    font-style: italic;
+    color: #9b8267;
+}
+
+.intro > p:last-child {
+    color: #777;
+    font-size: 14px;
+}
+
+/* SECTION HEADINGS */
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-top: 8px;
+}
+
+/* COLLECTIONS */
+.collections {
+    padding: 65px 7% 100px;
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.collection-card {
+    text-align: center;
+}
+
+.collection-image {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.collection-card {
+    overflow: hidden;
+}
+
+.collection-card:hover .collection-image {
+    transform: scale(1.035);
+}
+
+.collection-card h3 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin: 20px 0 5px;
+}
+
+.collection-card a {
+    font-size: 11px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #191919;
+}
+
+/* SHOP */
+.shop {
+    padding: 90px 7%;
+    background: #eeece5;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: #f7f5f0;
+    padding-bottom: 25px;
+    text-align: left;
+}
+
+.product-image {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-category {
+    color: #9b8062;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin: 18px 15px 5px;
+}
+
+.product-card h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 15px;
+}
+
+.product-price {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 7px 15px 15px;
+}
+
+.product-card label {
+    display: block;
+    font-size: 11px;
+    margin: 0 15px 5px;
+}
+
+.size-select {
+    width: calc(100% - 30px);
+    margin: 0 15px 12px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #ddd;
+}
+
+.add-button {
+    width: calc(100% - 30px);
+    margin: 0 15px;
+    padding: 13px;
+    border: none;
+    background: #191919;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.add-button:hover {
+    background: #9b8062;
+}
+
+/* BRAND STORY */
+.story {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    color: white;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600')
+        center / cover no-repeat;
+}
+
+.story-content {
+    max-width: 550px;
+}
+
+.story-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.story-content > p:not(:first-child) {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.story-content a {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+}
+
+/* CART */
+.cart-section {
+    padding: 90px 10%;
+    background: #f7f5f0;
+}
+
+#cartItemsCount {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-item h3 {
+    font-size: 16px;
+}
+
+.cart-item p {
+    font-size: 12px;
+    color: #777;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.quantity-controls button {
+    border: 1px solid #ddd;
+    background: white;
+    width: 28px;
+    height: 28px;
+}
+
+.remove-item {
+    border: none;
+    background: none;
+    color: #99765b;
+    font-size: 10px;
+    margin-top: 10px;
+}
+
+.empty-cart {
+    color: #777;
+    padding: 20px 0;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ddd;
+    margin-top: 25px;
+    padding-top: 25px;
+}
+
+.checkout-button {
+    width: 100%;
+    padding: 16px;
+    background: #191919;
+    color: white;
+    border: none;
+    margin-top: 25px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.cart-note {
+    color: #777;
+    font-size: 11px;
+    margin-top: 12px;
+    text-align: center;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    text-align: center;
+    padding: 90px 20px;
+    background: #e9e5dc;
+}
+
+.newsletter h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.newsletter > p:not(:first-child) {
+    font-size: 13px;
+    color: #777;
+}
+
+.newsletter form {
+    display: flex;
+    max-width: 500px;
+    margin: 30px auto 0;
+}
+
+.newsletter input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #ccc;
+    background: #f7f5f0;
+    outline: none;
+}
+
+.newsletter form button {
+    padding: 15px 22px;
+    border: none;
+    background: #191919;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+#newsletterMessage {
+    margin-top: 15px;
+    color: #55704e;
+    font-size: 13px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    background: #191919;
+    color: white;
+    padding: 55px 20px 25px;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    letter-spacing: 5px;
+}
+
+.footer > p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin: 12px 0;
+    color: #ccc;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.copyright {
+    border-top: 1px solid #444;
+    padding-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .collection-image {
+        height: 320px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        height: 70px;
+        padding: 0 5%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #f7f5f0;
+        flex-direction: column;
+        gap: 0;
+        padding: 10px 5%;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 13px 0;
+    }
+
+    .cart-link {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 50px 7%;
+    }
+
+    .collection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-image {
+        height: 400px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .product-image {
+        height: 230px;
+    }
+
+    .product-card h3 {
+        font-size: 13px;
+    }
+
+    .story-content h2 {
+        font-size: 50px;
+    }
+
+    .newsletter form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+}
